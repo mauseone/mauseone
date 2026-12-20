@@ -1,116 +1,64 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><meta name="description" content="MauseOne — street and documentary photography based in Singapore."><title>MauseOne — Close enough to see their eyes.</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101010;color:#e9e1d4;font-family:Arial,Helvetica,sans-serif}button,a{color:inherit}button{font:inherit;cursor:pointer}a{text-decoration:none}button:focus-visible,a:focus-visible{outline:2px solid #e9e1d4;outline-offset:5px}img{display:block;width:100%}header{height:62px;background:#0b0b0b;display:flex;align-items:center;justify-content:space-between;padding:0 5%}.brand{display:flex;align-items:center;gap:15px}.mark{display:grid;place-items:center;background:#c71920;color:white;border-radius:50%;width:39px;height:39px;font-weight:bold;font-size:17px}.word{letter-spacing:.32em;font-size:15px}.word small{display:block;font:italic 13px Georgia;letter-spacing:.05em;margin-top:5px}nav{display:flex;gap:32px;font-size:11px;letter-spacing:.2em}nav a:hover{color:white}.hero{position:relative;isolation:isolate;overflow:hidden;background:#171717;height:clamp(480px,66.67vw,calc(100svh - 82px));min-height:min(66.67vw,calc(100svh - 82px))}.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s;z-index:-3}.slide.active{opacity:1;z-index:-2}.slide img{height:100%;object-fit:cover}.shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.48),rgba(0,0,0,.12) 45%,transparent 70%),linear-gradient(0deg,rgba(0,0,0,.68),transparent 28%);pointer-events:none}.hero-copy{position:absolute;left:9%;bottom:15%;pointer-events:none;text-shadow:0 2px 18px #0008}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;margin:0}h1{font-size:clamp(40px,5.1vw,82px);line-height:1.08;letter-spacing:-.035em}.rule{width:48px;height:1px;background:#bcb0a0;margin:24px 0}.eyebrow{font-size:10px;letter-spacing:.3em;line-height:1.9;text-transform:uppercase}.arrow{position:absolute;top:50%;transform:translateY(-50%);background:#0003;border:0;font-size:30px;width:42px;height:55px}.prev{left:1.5%}.next{right:1.5%}.controls{position:absolute;bottom:24px;left:9%;right:9%;display:flex;align-items:center;gap:20px;font-size:11px;letter-spacing:.12em}.bars{display:flex;gap:7px;width:min(240px,50vw)}.bar{position:relative;height:24px;flex:1;border:0;background:none;padding:0}.bar:before,.bar span{content:'';position:absolute;top:11px;left:0;height:2px;background:#ffffff55;width:100%}.bar span{background:#eee5d5;width:0}.pause{border:0;background:none;font-size:17px;padding:5px}.section{padding:76px 6%;max-width:1500px;margin:auto}.heading{text-align:center;margin-bottom:38px}.heading h2{font-size:clamp(32px,4vw,49px);margin:12px 0}.heading .rule{margin:22px auto}.muted{color:#a9a197}.featured{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1200px;margin:auto}.photo{border:0;padding:0;background:#171717;display:block;width:100%;overflow:hidden}.featured .photo{aspect-ratio:4/3}.featured img{height:100%;object-fit:cover}.photo img{transition:transform .4s}.photo:hover img{transform:scale(1.025)}.outline{display:table;border:1px solid #847a6c;padding:15px 24px;margin:35px auto 0;background:transparent;font-size:12px;letter-spacing:.08em}.outline:hover{background:#e9e1d4;color:#101010}.collections{border-top:1px solid #35322e}.bands{display:grid;gap:12px}.band{position:relative;isolation:isolate;display:flex;align-items:end;justify-content:space-between;gap:15px;overflow:hidden;min-height:180px;aspect-ratio:5/1;padding:28px 5%;border:0;text-align:left;background:#222}.band img{position:absolute;inset:0;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}.band:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0009,#0002),linear-gradient(0deg,#0008,transparent);z-index:-1}.band:hover img{transform:scale(1.035)}.band h3{font-size:clamp(38px,5.5vw,76px)}.band p{margin:0;font:italic 17px Georgia}.band .count{font-size:11px;letter-spacing:.1em;margin-top:10px;display:block}.gallery{columns:3;column-gap:14px}.gallery .photo{break-inside:avoid;margin-bottom:14px}.gallery img{height:auto}.gallery-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.gallery-top h2{font-size:clamp(38px,6vw,70px)}[hidden]{display:none!important}.about{text-align:center;border-top:1px solid #35322e}.about p{font:20px/1.8 Georgia;max-width:650px;margin:24px auto;color:#c9c0b3}footer{text-align:center;border-top:1px solid #35322e;padding:32px;font-size:11px;letter-spacing:.15em;color:#9c968c}dialog{border:0;padding:0;background:#080808;color:#eee;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}dialog::backdrop{background:#080808}.viewer{height:100%;display:grid;grid-template-rows:1fr 54px;padding:45px 55px 10px}.viewer img{height:100%;width:100%;min-height:0;object-fit:contain}.viewer-controls{display:flex;justify-content:center;align-items:center;gap:25px}.viewer button,.close{background:transparent;border:0;padding:12px}.close{position:absolute;right:12px;top:8px;font-size:26px}
-@media(max-width:700px){header{height:53px;padding:0 5%}.word{font-size:12px}.mark{width:34px;height:34px}nav{gap:15px;font-size:10px}.hero{height:76svh;min-height:460px;max-height:780px}.hero-copy{left:7%;right:7%;bottom:15%}h1{font-size:clamp(35px,9vw,52px)}.shade{background:linear-gradient(0deg,#000d, #0006 35%,transparent 65%)}.arrow{top:42%;width:32px}.controls{left:7%;right:7%;bottom:17px;gap:12px}.section{padding:52px 5%}.featured{grid-template-columns:repeat(2,1fr);gap:8px}.band{aspect-ratio:2.2/1;min-height:150px;padding:18px;align-items:end}.band p{font-size:13px}.band h3{font-size:38px}.gallery{columns:2;column-gap:8px}.gallery .photo{margin-bottom:8px}.viewer{padding:45px 8px 10px}.about p{font-size:18px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-
-.hero,.band{color:#e9e1d4}
-nav{align-items:center}
-.theme-toggle{border:1px solid #847a6c;background:none;padding:7px 10px;font-size:10px;letter-spacing:.1em}
-figure{margin:0;min-width:0}.gallery figure{break-inside:avoid;margin-bottom:20px}.gallery figure .photo{margin-bottom:0}
-figcaption{font-size:10px;letter-spacing:.09em;color:#a9a197;padding:9px 0 4px}
-.coffee{text-align:center;border-top:1px solid #35322e}.coffee h2{font-size:clamp(32px,4vw,49px);margin:15px 0}.coffee p{max-width:600px;margin:20px auto;font:20px/1.7 Georgia}.coffee .rule{margin:24px auto}
-.social{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;margin:22px 0}.social a:hover{text-decoration:underline}
-html[data-theme="light"] body{background:#f7f4ed;color:#292622}html[data-theme="light"] header{background:#f7f4ed}html[data-theme="light"] .muted,html[data-theme="light"] figcaption,html[data-theme="light"] footer{color:#6e675d}html[data-theme="light"] .about p{color:#49443d}html[data-theme="light"] .collections,html[data-theme="light"] .about,html[data-theme="light"] .coffee,html[data-theme="light"] footer{border-color:#d4ccc0}html[data-theme="light"] nav a:hover{color:#9c191e}html[data-theme="light"] .outline:hover{background:#292622;color:#f7f4ed}html[data-theme="light"] button:focus-visible,html[data-theme="light"] a:focus-visible{outline-color:#a71920}
-@media(max-width:700px){header{height:auto;min-height:53px;flex-wrap:wrap;gap:10px;padding:10px 5%}nav{gap:13px;flex-wrap:wrap}.theme-toggle{padding:5px 7px}.coffee p{font-size:18px}.gallery figure{margin-bottom:12px}}
-
-.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,76px);align-items:center;max-width:1150px;margin:42px auto 0;text-align:left}.self-portrait img{width:100%;height:auto}.self-portrait figcaption{padding-top:12px}.about-text p{margin:0 0 20px;font-size:19px;line-height:1.7}.about-text p:last-child{margin-bottom:0}@media(max-width:700px){.about-layout{grid-template-columns:1fr;gap:24px;margin-top:28px}.about-text p{font-size:18px}.about h2{font-size:36px!important}}
-.mouse-mark{width:66px;height:53px;flex:none;display:block}@media(max-width:700px){.mouse-mark{width:53px;height:43px}}
-
-.brand-logo{width:143px;height:auto;max-height:49px;object-fit:contain;object-position:left center}.logo-light{display:none}html[data-theme="light"] .logo-dark{display:none}html[data-theme="light"] .logo-light{display:block}@media(max-width:700px){.brand-logo{width:109px;max-height:36px}}
- .journal{border-top:1px solid #35322e}.journal-preview{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;max-width:1150px;margin:auto}.journal-preview img{height:auto}.journal-preview h3{font-size:clamp(28px,3.5vw,44px);line-height:1.15;margin:15px 0}.journal-preview p{font:19px/1.65 Georgia}.journal-preview .outline{margin:24px 0 0;display:inline-block}html[data-theme="light"] .journal{border-color:#d4ccc0}@media(max-width:700px){.journal-preview{grid-template-columns:1fr}}</style> 
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://mauseone.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MauseOne">
-<meta property="og:title" content="MauseOne — Close enough to see their eyes.">
-<meta property="og:description" content="Street and documentary photography based in Singapore. Life, as I see it.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mause — Proof of life. Street photography from Singapore.</title>
+<meta name="description" content="Street photography by Mause, based in Singapore. A new site is on its way.">
+<meta property="og:title" content="Proof of life. — Street photography by Mause">
+<meta property="og:description" content="A new site is on its way. Meanwhile: @mause.one">
+<meta property="og:image" content="https://mauseone.com/og-5120.jpg">
 <meta property="og:url" content="https://mauseone.com/">
-<meta property="og:image" content="https://mauseone.com/images/seoul-18.jpg">
-<meta property="og:image:alt" content="Woman with an umbrella outside a shop">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MauseOne — Close enough to see their eyes.">
-<meta name="twitter:description" content="Street and documentary photography based in Singapore. Life, as I see it.">
-<meta name="twitter:image" content="https://mauseone.com/images/seoul-18.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSXXSWSEEG"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-DSXXSWSEEG');
-</script>
-</head><body>
-<header><a class="brand" href="#home" aria-label="MauseOne home"><img class="brand-logo logo-dark" alt="MauseOne" src="mauseone-logo-dark.png"><img class="brand-logo logo-light" alt="" src="mauseone-logo-light.png"></a><nav><a href="#featured-frames">FRAMES</a><a href="#journal">JOURNAL</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a><button class="theme-toggle" id="themeToggle" type="button">LIGHT</button></nav></header>
-<main id="home"><section class="hero" aria-label="Featured photographs"><div id="slides"></div><div class="shade"></div><div class="hero-copy"><h1>Close enough<br>to see their eyes.</h1><div class="rule"></div><div class="eyebrow">Street &amp; documentary<br>photography</div></div><button class="arrow prev" aria-label="Previous slide">‹</button><button class="arrow next" aria-label="Next slide">›</button><div class="controls"><span id="number">01 / 06</span><div class="bars" id="bars"></div><button class="pause" aria-label="Pause slideshow">Ⅱ</button></div></section>
-<section class="section" id="featured-frames"><div class="heading"><div class="eyebrow muted">Frames</div><h2>The Ones That Stayed</h2><div class="rule"></div></div><div class="featured" id="featured"></div><a class="outline" href="#frames">Explore the frames →</a></section>
-<section class="section collections" id="frames"><div class="heading"><div class="eyebrow muted">The collection</div><h2>Beyond the moment.</h2><p class="muted">73 photographs. Four perspectives.</p></div><div class="bands" id="bands"></div><div id="collection" hidden><div class="gallery-top"><h2 id="collectionTitle"></h2><button class="outline" style="margin:0" id="back">← All collections</button></div><p id="collectionNote" class="muted"></p><div class="gallery" id="gallery"></div></div></section>
-<section class="section journal" id="journal"><div class="heading"><div class="eyebrow muted">Journal</div><h2>Field notes.</h2><div class="rule"></div></div><div class="journal-preview"><a href="journal/27mm/index.html"><img src="journal/27mm/images/04-return-to-27mm/DSCF2395.jpg" alt="Barista at work in Seoul" loading="lazy"></a><div><div class="eyebrow muted">December 2026 · Seoul</div><h3><a href="journal/27mm/index.html">27mm — A Distance I Couldn't Quite Close (Yet)</a></h3><p>Field notes on the Voigtländer Ultron 27mm f/2</p><a class="outline" href="journal/27mm/index.html">Read journal →</a></div></div></section>
-<section class="section about" id="about"><div class="eyebrow muted">Behind the frames</div><h2 style="font-size:48px;margin-top:15px">Life, as I see it.</h2><div class="about-layout"><figure class="self-portrait"><img src="images/mauseself.jpg" alt="Mause photographing his reflection in a street mirror" loading="lazy"><figcaption>Behind the camera.</figcaption></figure><div class="about-text"><p>MauseOne is a personal photography project based in Singapore, documenting ordinary moments and the people who inhabit them.</p><p>I'm drawn to fleeting expressions, quiet exchanges between strangers, and people simply going about their day. I like to get close enough to see their eyes.</p><p>I don't photograph for a living. I photograph because I enjoy the process of looking, noticing and discovering something I might otherwise have walked past.</p><p>Perhaps one day, someone in these photographs will stumble upon their own image and remember an otherwise ordinary day.</p><p>Until then, this is life as I see it.</p></div></div></section>
-<section class="section coffee" id="contact"><div class="eyebrow muted">Coffee with Mause</div><h2>Good coffee. Better conversations.</h2><div class="rule"></div><p>If you're in Singapore and fancy a conversation about photography, life, or simply the things we notice along the way, I'd love to hear from you.</p><p>No agenda. Just coffee.</p><a class="outline" href="mailto:hello@mauseone.com?subject=Coffee%20with%20Mause">Let's grab a coffee →</a></section></main>
-<footer><div class="word">MAUSEONE</div><div class="social"><a href="https://instagram.com/mause.one" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://tiktok.com/@mausetrap" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://t.me/mause1" target="_blank" rel="noopener noreferrer">Telegram</a><a href="mailto:hello@mauseone.com">Email</a></div><p>hello@mauseone.com</p><p>© 2026 MAUSEONE · SINGAPORE</p><p>Life, as I see it.</p></footer>
-<dialog id="lightbox" aria-label="Photograph viewer"><button class="close" aria-label="Close viewer">×</button><div class="viewer"><img id="large" alt=""><div class="viewer-controls"><button id="lbPrev">← Previous</button><span id="lbCount"></span><button id="lbNext">Next →</button></div></div></dialog>
-<script>
-const collections={"Glances": ["seoul-01.jpg", "tokyo-03.jpg", "hkg-05.jpg", "jogja-04.jpg", "seoul-03.jpg", "seoul-04.jpg", "seoul-05.jpg", "seoul-08.jpg", "seoul-17.jpg"], "Together": ["seoul-06.jpg", "tokyo-13.jpg", "hkg-06.jpg", "jogja-02.jpg", "seoul-09.jpg", "tokyo-15.jpg", "hkg-13.jpg", "jogja-08.jpg", "seoul-15.jpg", "tokyo-19.jpg", "jogja-12.jpg", "seoul-19.jpg", "tokyo-24.jpg", "seoul-24.jpg"], "Ordinary": ["seoul-02.jpg", "tokyo-02.jpg", "hkg-02.jpg", "jogja-03.jpg", "seoul-07.jpg", "tokyo-04.jpg", "hkg-03.jpg", "jogja-06.jpg", "seoul-13.jpg", "tokyo-05.jpg", "hkg-04.jpg", "jogja-09.jpg", "seoul-20.jpg", "tokyo-07.jpg", "hkg-08.jpg", "jogja-11.jpg", "seoul-22.jpg", "tokyo-09.jpg", "hkg-10.jpg", "seoul-23.jpg", "tokyo-10.jpg", "hkg-11.jpg", "tokyo-11.jpg", "hkg-12.jpg", "tokyo-12.jpg", "tokyo-14.jpg", "tokyo-16.jpg", "tokyo-18.jpg", "tokyo-21.jpg", "tokyo-22.jpg"], "Stillness": ["seoul-10.jpg", "tokyo-01.jpg", "hkg-01.jpg", "jogja-01.jpg", "seoul-11.jpg", "tokyo-06.jpg", "hkg-07.jpg", "jogja-05.jpg", "seoul-12.jpg", "tokyo-08.jpg", "hkg-09.jpg", "jogja-07.jpg", "seoul-14.jpg", "tokyo-17.jpg", "jogja-10.jpg", "seoul-16.jpg", "tokyo-20.jpg", "seoul-18.jpg", "tokyo-23.jpg", "seoul-21.jpg"]};
-const heroPhotos=[
-['seoul-18.jpg',.62,.76,'Woman with an umbrella outside a shop'],
-['tokyo-03.jpg',.73,.33,'Woman in sunlight'],
-['hkg-01.jpg',.76,.43,'Man framed by escalator rails'],
-['seoul-04.jpg',.59,.30,'Two women in a crowd'],
-['hkg-09.jpg',.49,.37,'Woman amid a crowd'],
-['seoul-19.jpg',.72,.49,'Couple beneath a staircase']
-];
-const featured=['seoul-16.jpg','tokyo-08.jpg','jogja-05.jpg','seoul-14.jpg','hkg-08.jpg','tokyo-13.jpg'];
-const covers={Glances:['seoul-04.jpg','The things eyes say.','50% 28%'],Together:['seoul-19.jpg','The spaces between us.','65% 48%'],Ordinary:['hkg-08.jpg','Life, as it happens.','50% 45%'],Stillness:['seoul-18.jpg','When the world slows down.','60% 72%']};
-const $=s=>document.querySelector(s),src=f=>'images/'+f;
-let active=0,elapsed=0,last=performance.now(),paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const stage=$('.hero');
-heroPhotos.forEach(([f,x,y,alt],i)=>{const s=document.createElement('div');s.className='slide';const im=new Image();im.src=src(f);im.alt=alt;s.append(im);$('#slides').append(s);im.addEventListener('load',layout);const b=document.createElement('button');b.className='bar';b.setAttribute('aria-label','Show slide '+(i+1));b.innerHTML='<span></span>';b.onclick=()=>show(i);$('#bars').append(b)});
-const slides=[...document.querySelectorAll('.slide')],bars=[...document.querySelectorAll('.bar')];
-function clamp(n){return Math.max(0,Math.min(1,n))}
-function layout(){const W=stage.clientWidth,H=stage.clientHeight;slides.forEach((s,i)=>{const im=s.firstChild;if(!im.naturalWidth)return;const scale=Math.max(W/im.naturalWidth,H/im.naturalHeight),iw=im.naturalWidth*scale,ih=im.naturalHeight*scale;const [,x,y]=heroPhotos[i];const px=iw>W+.1?clamp((x*iw-W*.55)/(iw-W)):.5;const py=ih>H+.1?clamp((y*ih-H*(i===0?.78:.40))/(ih-H)):.5;im.style.objectPosition=`${px*100}% ${py*100}%`})}
-function show(i){active=(i+slides.length)%slides.length;elapsed=0;last=performance.now();slides.forEach((s,j)=>{s.classList.toggle('active',j===active);s.setAttribute('aria-hidden',j!==active)});bars.forEach((b,j)=>{b.setAttribute('aria-current',j===active?'true':'false');b.firstChild.style.width=j<active?'100%':'0%'});$('#number').textContent=String(active+1).padStart(2,'0')+' / 06'}
-function tick(t){if(!paused&&!document.hidden&&!$('#lightbox').open){elapsed+=Math.min(t-last,100);if(elapsed>=7000)show(active+1);bars[active].firstChild.style.width=(elapsed/70)+'%'}last=t;requestAnimationFrame(tick)}
-$('.prev').onclick=()=>show(active-1);$('.next').onclick=()=>show(active+1);function pauseLabel(){$('.pause').textContent=paused?'▶':'Ⅱ';$('.pause').setAttribute('aria-label',paused?'Play slideshow':'Pause slideshow')};$('.pause').onclick=()=>{paused=!paused;pauseLabel()};window.addEventListener('resize',layout);show(0);layout();pauseLabel();requestAnimationFrame(tick);
-let startX=0;stage.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>45)show(active+(dx<0?1:-1))},{passive:true});
-const places={seoul:'Seoul, 2026',tokyo:'Tokyo, 2026',hkg:'Hong Kong, 2026',jogja:'Yogyakarta, 2025'};
-const place=f=>places[f.split('-')[0]]||'';
-let viewing=[],viewIndex=0;const lb=$('#lightbox');
-function renderViewer(){$('#large').src=src(viewing[viewIndex]);$('#lbCount').textContent=place(viewing[viewIndex])+' · '+(viewIndex+1)+' / '+viewing.length;$('#large').alt='MauseOne photograph — '+place(viewing[viewIndex])}
-function openViewer(files,i){viewing=files;viewIndex=i;renderViewer();lb.showModal();document.body.style.overflow='hidden'}
-function move(d){viewIndex=(viewIndex+d+viewing.length)%viewing.length;renderViewer()}
-$('.close').onclick=()=>lb.close();$('#lbPrev').onclick=()=>move(-1);$('#lbNext').onclick=()=>move(1);lb.addEventListener('close',()=>document.body.style.overflow='');lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
-function fill(el,files){el.replaceChildren();files.forEach((f,i)=>{const b=document.createElement('button');b.className='photo';b.setAttribute('aria-label','View photograph '+(i+1));const im=new Image();im.src=src(f);im.alt='MauseOne photograph '+(i+1);im.loading='lazy';b.append(im);b.onclick=()=>openViewer(files,i);const fig=document.createElement('figure');const cap=document.createElement('figcaption');cap.textContent=place(f);fig.append(b,cap);el.append(fig)})}
-fill($('#featured'),featured);
-Object.entries(covers).forEach(([name,[file,note,pos]])=>{const b=document.createElement('button');b.className='band';b.innerHTML=`<img src="${src(file)}" alt="" loading="lazy" style="object-position:${pos}"><div><h3>${name}</h3><span class="count">${collections[name].length} photographs</span></div><p>${note} &nbsp; ↗</p>`;b.onclick=()=>{ $('#bands').hidden=true;$('#collection').hidden=false;$('#collectionTitle').textContent=name;$('#collectionNote').textContent=note;fill($('#gallery'),collections[name]);$('#frames').scrollIntoView()};$('#bands').append(b)});
-$('#back').onclick=()=>{$('#collection').hidden=true;$('#bands').hidden=false;$('#frames').scrollIntoView()};
-const themeButton=$('#themeToggle');
-function setTheme(mode){document.documentElement.dataset.theme=mode;themeButton.textContent=mode==='light'?'DARK':'LIGHT';themeButton.setAttribute('aria-label',mode==='light'?'Switch to dark theme':'Switch to light theme');document.querySelector('meta[name="theme-color"]').content=mode==='light'?'#f7f4ed':'#101010';try{localStorage.setItem('mauseone-theme',mode)}catch(e){}}
-let savedTheme='dark';try{savedTheme=localStorage.getItem('mauseone-theme')||'dark'}catch(e){}
-setTheme(savedTheme==='light'?'light':'dark');themeButton.onclick=()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light');
-</script>
-<!-- MauseOne image protection -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DSXXSWSEEG');</script>
 <style>
-  img {
-    -webkit-touch-callout: none;
-    -webkit-user-drag: none;
-    -webkit-user-select: none;
-    user-select: none;
+  @font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+  @font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+  @font-face{font-family:Inter;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:Inter;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+  :root{--bg:#1A1714;--bone:#ECE4D4;--muted:#A39A8C;--ox:#8B2E1F}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--bone)}
+  body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
+  .hero::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,rgba(26,23,20,.88) 0%,rgba(26,23,20,.55) 38%,rgba(26,23,20,0) 65%),
+               linear-gradient(0deg,rgba(26,23,20,.9) 0%,rgba(26,23,20,0) 45%)}
+  .copy{position:relative;z-index:1;padding:0 6vw 9vh;max-width:1000px}
+  h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(56px,9vw,132px);line-height:.95;letter-spacing:-.01em}
+  .by{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(22px,2.4vw,30px);margin-top:14px}
+  .note{color:var(--muted);font-size:15px;line-height:1.6;margin-top:28px;max-width:420px}
+  .links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px;font-size:14px;letter-spacing:.04em}
+  .links a{color:var(--bone);text-decoration:none;border-bottom:1px solid var(--ox);padding-bottom:3px}
+  .links a:hover{color:#fff;border-color:var(--bone)}
+  .place{position:absolute;right:4vw;bottom:3.5vh;z-index:1;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  @media (max-width:700px){
+    .hero img{object-position:78% 35%}
+    .hero::after{background:linear-gradient(0deg,rgba(26,23,20,.95) 0%,rgba(26,23,20,.7) 40%,rgba(26,23,20,0) 70%)}
+    .copy{padding-bottom:12vh}
+    .place{left:6vw;right:auto}
   }
 </style>
-
-<script>
-  document.addEventListener('contextmenu', function(e) {
-    if (e.target.closest('img')) {
-      e.preventDefault();
-    }
-  });
-
-  document.addEventListener('dragstart', function(e) {
-    if (e.target.closest('img')) {
-      e.preventDefault();
-    }
-  });
-</script>
-</body></html>
+</head>
+<body>
+<main class="hero">
+  <img src="/hero-5120.jpg" alt="Street photography in Asakusa, Tokyo: a blade of sunlight falls across a young woman's face as she waits beside a friend" fetchpriority="high">
+  <div class="copy">
+    <h1>Proof of life.</h1>
+    <p class="by">Street photography by Mause.</p>
+    <p class="note">A new site is on its way. Fewer photos, better ones. Meanwhile, I'm on Instagram, and I reply to everyone.</p>
+    <nav class="links">
+      <a href="https://instagram.com/mause.one">@mause.one</a>
+      <a href="mailto:hello@mauseone.com?subject=Tell%20me%20when%20the%20new%20site%20is%20up">Tell me when it's up</a>
+      <a href="/journal/27mm/">Read: the 27mm notes</a>
+    </nav>
+  </div>
+  <p class="place">Tokyo</p>
+</main>
+</body>
+</html>
