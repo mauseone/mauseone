@@ -432,12 +432,82 @@
  ],
  "EXTRAS": [
   {
-   "id": "2642",
-   "w": 1800,
-   "h": 1200,
+   "id": "2246",
    "place": "Seoul",
    "date": "Dec 2026",
-   "back": "",
+   "back": "Surely the lions aren’t that uninteresting?",
+   "specs": [
+    "Voigtländer 27mm f/2",
+    "f/8",
+    "1/250",
+    "ISO 640"
+   ],
+   "series": [
+    "light"
+   ],
+   "alt": "On a safari bus in Seoul, sunlight falls across a young woman’s profile as she looks away from the enclosure, while her friend in a banana headband films the animals",
+   "w": 1800,
+   "h": 1183
+  },
+  {
+   "id": "5936",
+   "place": "Tokyo",
+   "date": "Jan 2026",
+   "back": "Not from here either. Better hair, though.",
+   "specs": [
+    "XF 35mm f/1.4",
+    "f/9",
+    "1/30",
+    "ISO 160"
+   ],
+   "series": [
+    "light"
+   ],
+   "alt": "A young man with backlit curly hair and glasses stands still on a Tokyo platform as a green Yamanote line train blurs past behind him",
+   "w": 1800,
+   "h": 1141
+  },
+  {
+   "id": "1884",
+   "place": "Seoul",
+   "date": "Dec 2026",
+   "back": "Look, Ma, Inception-style photo!",
+   "specs": [
+    "XF 35mm f/1.4",
+    "f/2",
+    "1/250",
+    "ISO 125"
+   ],
+   "series": [
+    "screens"
+   ],
+   "alt": "A phone screen sharply shows a giant cross-eyed mannequin head with red lips, while the real head looms out of focus behind it",
+   "w": 1800,
+   "h": 1200
+  },
+  {
+   "id": "5335",
+   "place": "Tokyo",
+   "date": "Jan 2026",
+   "back": "So, treasure underneath?",
+   "specs": [
+    "XF 35mm f/1.4",
+    "f/1.4",
+    "1/60",
+    "ISO 640"
+   ],
+   "series": [
+    "left-behind"
+   ],
+   "alt": "Seen from above at dusk, a worn white X is painted on an empty Tokyo road while a woman waits in the shadows at the street corner",
+   "w": 1800,
+   "h": 1200
+  },
+  {
+   "id": "2637",
+   "place": "Seoul",
+   "date": "Dec 2026",
+   "back": "I’m thinking of its glory days.",
    "specs": [
     "Voigtländer 27mm f/2",
     "f/7.1",
@@ -447,7 +517,9 @@
    "series": [
     "left-behind"
    ],
-   "alt": "An abandoned red train carriage sits in a field of tall dry grass beneath bare winter trees and mountains outside Seoul"
+   "alt": "An abandoned red train carriage half hidden by tall pink winter grass beneath a bare tree and mountains outside Seoul",
+   "w": 1800,
+   "h": 1200
   }
  ],
  "HERO_POOL": [
