@@ -345,6 +345,17 @@ pages["about.html"] = head("About Mause — street photographer in Singapore", "
 </main>
 """ + foot() + "</body></html>\n"
 
+
+# ---------- THANKS (Buttondown redirect) ----------
+pages["thanks.html"] = head("You're in — Mause", "Thanks for subscribing.") + nav("") + """
+<main class="wrap" style="min-height:70vh;display:grid;place-content:center;text-align:center">
+  <h1 style="font-size:clamp(56px,9vw,120px)">You're in.</h1>
+  <p style="font:italic 400 26px var(--serif);color:var(--muted);margin:16px auto 8px;max-width:30ch">If you haven't yet, check your inbox and confirm. Then I'll write when there's something new.</p>
+  <p style="color:var(--muted);margin:0 0 32px">Could be a month. I have a day job.</p>
+  <p style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="work.html">See the 25</a><a class="btn" href="index.html">Home</a></p>
+</main>
+""" + foot() + "</body></html>\n"
+
 # ---------- 404 ----------
 pages["404.html"] = head("Nothing here — Mause", "Page not found.") + nav("") + """
 <main class="wrap" style="min-height:70vh;display:grid;place-content:center;text-align:center">
@@ -354,8 +365,8 @@ pages["404.html"] = head("Nothing here — Mause", "Page not found.") + nav("") 
 </main>
 """ + foot() + "</body></html>\n"
 
-LIVE_PATHS = {"index.html":"index.html","work.html":"work.html","notes.html":"notes.html","about.html":"about.html","404.html":"404.html","note-27mm.html":"journal/27mm/index.html"}
-LIVE_URLS = {"index.html":"/","work.html":"/work","notes.html":"/notes","about.html":"/about","note-27mm.html":"/journal/27mm/"}
+LIVE_PATHS = {"thanks.html":"thanks.html","index.html":"index.html","work.html":"work.html","notes.html":"notes.html","about.html":"about.html","404.html":"404.html","note-27mm.html":"journal/27mm/index.html"}
+LIVE_URLS = {"thanks.html":"/thanks","index.html":"/","work.html":"/work","notes.html":"/notes","about.html":"/about","note-27mm.html":"/journal/27mm/"}
 for k,_ in SERIES_LIST:
     LIVE_PATHS[f"series-{k}.html"] = f"series/{k}.html"; LIVE_URLS[f"series-{k}.html"] = f"/series/{k}"
 
@@ -398,11 +409,13 @@ else:
     # sitemap with images, robots
     urls = []
     for name, u in LIVE_URLS.items():
+        if name == "thanks.html": continue
         imgs = []
         if name == "work.html": imgs = PHOTOS
         elif name.startswith("series-"): k = name[7:-5]; imgs = [p for p in PHOTOS+EXTRAS if k in p["series"]]
         im = "".join(f"<image:image><image:loc>{SITE}/img/{p['id']}.jpg</image:loc></image:image>" for p in imgs)
         urls.append(f"<url><loc>{SITE}{u}</loc>{im}</url>")
     open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' + "".join(urls) + "</urlset>\n")
+    open(os.path.join(OUT, "_redirects"), "w").write("/journal /notes 301\n/journal/ /notes 301\n/coffee /about#coffee 301\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 print("built", len(pages), "pages", "(" + MODE + ")")
