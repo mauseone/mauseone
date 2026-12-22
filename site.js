@@ -10,7 +10,7 @@
     <figure class="print" tabindex="0" role="button" aria-pressed="false"
       aria-label="${esc(p.place)}, ${esc(year(p))}. Press to turn the print over." data-id="${esc(p.id)}">
       <div class="card">
-        <div class="face front"><img src="${window.ASSET || ''}img/${esc(p.id)}.jpg" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" loading="${opts.eager ? 'eager' : 'lazy'}" decoding="async"></div>
+        <div class="face front"><img src="${window.ASSET || ''}img/${esc(p.id)}.jpg${window.V ? '?v=' + window.V : ''}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" loading="${opts.eager ? 'eager' : 'lazy'}" decoding="async"></div>
         <div class="face back" aria-hidden="true">
           <div>
             <div class="row"><div class="place">${esc(p.place)}</div><div class="date">${esc(p.date)}</div></div>
