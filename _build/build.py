@@ -138,7 +138,7 @@ pages["index.html"] = head("Mause — Proof of life. Street photography from Sin
 {
   const p = pickHero();
   const img = document.getElementById('heroimg');
-  img.src = (window.ASSET||'') + 'img/hero-' + p.id + '.jpg'; img.alt = p.alt;
+  img.src = (window.ASSET||'') + 'img/hero-' + p.id + '.jpg' + (window.V ? '?v=' + window.V : ''); img.alt = p.alt;
   const pos = {'5120':'72% 40%','8554':'50% 28%','5946':'55% 50%','1904':'60% 50%','4183':'50% 45%','3477':'50% 55%'};
   img.style.objectPosition = pos[p.id] || '50% 50%';
   document.getElementById('heroplace').textContent = p.place;
@@ -363,6 +363,9 @@ GTAG = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-DSXXS
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DSXXSWSEEG');</script>
 """
 
+import time
+VER = time.strftime("%Y%m%d%H%M")
+
 def to_live(name, c):
     c = re.sub(r'<meta name="claude:search"[^>]*>\n', "", c)
     # page links
@@ -375,7 +378,8 @@ def to_live(name, c):
     url = SITE + LIVE_URLS.get(name, "/")
     extra = f'<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n<meta name="twitter:card" content="summary_large_image">\n' + GTAG
     c = c.replace("</head>", extra + "</head>", 1)
-    c = c.replace('<script src="/photos.js"></script>', '<script>window.ASSET="/"</script>\n<script src="/photos.js"></script>', 1)
+    c = re.sub(r'(src|href|content)="((?:https://mauseone\.com)?/(?:img/[^"?]+\.jpg|site\.css|site\.js|photos\.js))"', lambda m: f'{m.group(1)}="{m.group(2)}?v={VER}"', c)
+    c = c.replace(f'<script src="/photos.js?v={VER}"></script>', f'<script>window.ASSET="/";window.V="{VER}"</script>\n<script src="/photos.js?v={VER}"></script>', 1)
     return c
 
 if MODE == "preview":
