@@ -7,7 +7,7 @@
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--bone);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
-img{display:block;max-width:100%;height:auto}
+img{display:block;max-width:100%;height:auto;-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* header */

@@ -61,6 +61,10 @@
     return out;
   };
 
+  // Light protection: no right-click menu or dragging on photos (text and links still work normally).
+  document.addEventListener('contextmenu', e => { if (e.target.closest('img')) e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.closest('img')) e.preventDefault(); });
+
   // Sign-up: posts to Buttondown in a new tab, which sends the confirmation email.
   document.querySelectorAll('.signup form').forEach(f => f.addEventListener('submit', e => {
     const msg = f.parentElement.querySelector('.msg');
