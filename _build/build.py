@@ -127,7 +127,7 @@ pages["index.html"] = head("Mause — Proof of life. Street photography from Sin
   <a href="series-rest.html"><b>Rest</b><span>People, finally sitting down</span></a>
   <a href="series-screens.html"><b>Screens</b><span>Lit from below</span></a>
   <a href="series-light.html"><b>Light</b><span>It got there first</span></a>
-  <a href="series-left-behind.html"><b>Left Behind</b><span>No faces. Coming soon</span></a>
+  <a href="series-left-behind.html"><b>Left Behind</b><span>After everyone’s gone</span></a>
 </nav>
 
 <p class="coffee">Say hi. <a class="link" href="about.html#coffee">I reply to everyone.</a></p>
