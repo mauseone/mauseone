@@ -117,7 +117,7 @@ pages["index.html"] = head("Mause — Proof of life. Street photography from Sin
 </style>
 <main>
 <section class="hero" id="hero"><img id="heroimg" src="img/hero-8554.jpg" style="object-position:50% 28%" alt='""" + E(BYID["8554"]["alt"]) + """' fetchpriority="high">
-  <div class="copy"><h1>Proof of life.</h1><p class="by">25 frames from 2026, by Mause.</p><p class="sub">Each one has a story on the back.</p><a class="btn solid cta" href="work.html">Start here →</a></div>
+  <div class="copy"><h1>Proof of life.</h1><p class="by">Street photography by Mause.</p><p class="sub">Every frame has a story on the back.</p><a class="btn solid cta" href="work.html">Start here →</a></div>
   <p class="place" id="heroplace">Hong Kong</p>
 </section>
 
