@@ -95,6 +95,10 @@ pages["index.html"] = head("Mause — Proof of life. Street photography from Sin
 .hero .copy{position:relative;z-index:1;padding:0 clamp(20px,5vw,56px) 10vh}
 .hero h1{font-size:clamp(60px,10vw,140px);line-height:.95}
 .hero .by{font:italic 400 clamp(22px,2.4vw,30px) var(--serif);margin:12px 0 0}
+.hero .sub{font-size:15px;color:var(--bone);opacity:.85;margin:8px 0 0}
+.hero .cta{margin-top:26px}
+.btn.solid{background:var(--bone);color:var(--bg)}
+.btn.solid:hover{background:transparent;color:var(--bone)}
 .hero .place{position:absolute;right:clamp(20px,5vw,56px);bottom:4vh;z-index:1;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 @media(max-width:700px){.hero::after{background:linear-gradient(0deg,rgba(26,23,20,.95),rgba(26,23,20,.6) 45%,rgba(26,23,20,0) 75%)}.hero .place{left:clamp(20px,5vw,56px);right:auto}}
 .few{padding-top:80px}
@@ -113,7 +117,7 @@ pages["index.html"] = head("Mause — Proof of life. Street photography from Sin
 </style>
 <main>
 <section class="hero" id="hero"><img id="heroimg" src="img/hero-8554.jpg" style="object-position:50% 28%" alt='""" + E(BYID["8554"]["alt"]) + """' fetchpriority="high">
-  <div class="copy"><h1>Proof of life.</h1><p class="by">Street photography by Mause.</p></div>
+  <div class="copy"><h1>Proof of life.</h1><p class="by">25 frames from 2026, by Mause.</p><p class="sub">Each one has a story on the back.</p><a class="btn solid cta" href="work.html">Start here →</a></div>
   <p class="place" id="heroplace">Hong Kong</p>
 </section>
 
