@@ -18,6 +18,9 @@ img{display:block;max-width:100%;height:auto;-webkit-user-drag:none;-webkit-touc
 .top nav{display:flex;gap:clamp(14px,3vw,32px);font-size:14px}
 .top nav a{text-decoration:none;color:var(--bone);opacity:.85;padding:10px 0}
 .top nav a:hover,.top nav a[aria-current]{opacity:1;box-shadow:inset 0 -1px 0 var(--ox2)}
+.top nav .ig{display:inline-flex;align-items:center;gap:7px;border-left:1px solid var(--line);padding-left:clamp(14px,3vw,32px)}
+.top nav .ig:hover{box-shadow:none;color:var(--ox2)}
+@media(max-width:700px){.top nav .ig span{display:none}}
 
 /* shared */
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
